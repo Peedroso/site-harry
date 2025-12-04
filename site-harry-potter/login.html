@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Entrar - Mundo Bruxo</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="mini-header">
+<div class="topbar">
+<div class="logo">Mundo Bruxo</div>
+<nav class="nav">
+<a href="index.html">Início</a>
+<a href="loja.html">Loja</a>
+<a href="cart.html">Carrinho (<span id="cart-count-4">0</span>)</a>
+</nav>
+</div>
+</header>
+<main class="box form-box">
+<div class="auth">
+<div id="form-login">
+<h2>Entrar</h2>
+<input id="login-email" type="email" placeholder="Email" />
+<input id="login-pass" type="password" placeholder="Senha" />
+<button id="btn-login">Entrar</button>
+<p>Não tem conta? <a href="#cadastro" id="show-cad">Cadastre-se</a></p>
+</div>
+<div id="form-cad" style="display:none;">
+<h2>Cadastro</h2>
+<input id="cad-name" type="text" placeholder="Nome" />
+<input id="cad-email" type="email" placeholder="Email" />
+<input id="cad-pass" type="password" placeholder="Senha" />
+<button id="btn-cad">Cadastrar</button>
+<p>Já tem conta? <a href="#login" id="show-login">Entrar</a></p>
+</div>
+</div>
+</main>
+<footer>
+<p>© Mundo Bruxo • Login</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
